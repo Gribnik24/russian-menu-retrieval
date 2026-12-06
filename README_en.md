@@ -2,9 +2,9 @@
 
 [Русская версия](README.md)
 
-Code and data for *Effects of Data Representation Format and Predefined Filters on Semantic Search Quality* by N. V. Armbrister and I. I. Dolgopolov. We studied how the format of a menu item and filtering by predefined constraints affect the top five search results. We compared BM25 with four embedding models: MiniLM, E5-base, Giga 480M, and Qwen 0.6B.
+Code and data for *Effects of Data Representation Format and Predefined Filters on Semantic Search Quality in a Restaurant Menu* by N. V. Armbrister and I. I. Dolgopolov. A synthetic Russian-language menu was used to evaluate how item representation and filtering by predefined constraints affect ranking quality for the top five search results. The lexical retrieval method BM25 was compared with four embedding models (MiniLM, E5-base, Giga 480M, and Qwen 0.6B).
 
-The synthetic Russian-language menu has 13 categories, 643 dishes, and 900 orderable items. We used 28 tuning scenarios and 96 test scenarios, each with two query formulations. The three CSV files match [Synthetic Russian-Language Restaurant Menu Corpus, version 2 on Kaggle](https://www.kaggle.com/datasets/nikitaarmbrister/synthetic-russian-language-restaurant-menu-corpus/versions/2).
+The synthetic Russian-language menu has 13 categories, 643 dishes, and 900 orderable items. The experiment included 28 tuning scenarios and 96 test scenarios, with two query formulations per scenario. The three CSV files match [Synthetic Russian-Language Restaurant Menu Corpus on Kaggle](https://www.kaggle.com/datasets/nikitaarmbrister/synthetic-russian-language-restaurant-menu-corpus/versions/2).
 
 ## Reproduce the results
 
