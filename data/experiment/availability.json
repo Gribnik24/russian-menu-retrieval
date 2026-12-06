@@ -1,0 +1,622 @@
+[
+  {
+    "scenario_id": "E01",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E02",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E03",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E04",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E05",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E06",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E07",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E08",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E09",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E10",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E11",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E12",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E13",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E14",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E15",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E16",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E17",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E18",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "E19",
+    "state": "Да",
+    "witness_menu_item_id": 75
+  },
+  {
+    "scenario_id": "E20",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M01",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M02",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M03",
+    "state": "Да",
+    "witness_menu_item_id": 448
+  },
+  {
+    "scenario_id": "M04",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M05",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M06",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M07",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M08",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M09",
+    "state": "Да",
+    "witness_menu_item_id": 132
+  },
+  {
+    "scenario_id": "M10",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M11",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M12",
+    "state": "Да",
+    "witness_menu_item_id": 478
+  },
+  {
+    "scenario_id": "M13",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M14",
+    "state": "Да",
+    "witness_menu_item_id": 442
+  },
+  {
+    "scenario_id": "M15",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M16",
+    "state": "Да",
+    "witness_menu_item_id": 892
+  },
+  {
+    "scenario_id": "M17",
+    "state": "Да",
+    "witness_menu_item_id": 852
+  },
+  {
+    "scenario_id": "M18",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M19",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "M20",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "N01",
+    "state": "Да",
+    "witness_menu_item_id": 561
+  },
+  {
+    "scenario_id": "N02",
+    "state": "Да",
+    "witness_menu_item_id": 157
+  },
+  {
+    "scenario_id": "N03",
+    "state": "Да",
+    "witness_menu_item_id": 461
+  },
+  {
+    "scenario_id": "N04",
+    "state": "Да",
+    "witness_menu_item_id": 604
+  },
+  {
+    "scenario_id": "N05",
+    "state": "Да",
+    "witness_menu_item_id": 195
+  },
+  {
+    "scenario_id": "N06",
+    "state": "Да",
+    "witness_menu_item_id": 436
+  },
+  {
+    "scenario_id": "N07",
+    "state": "Да",
+    "witness_menu_item_id": 170
+  },
+  {
+    "scenario_id": "N08",
+    "state": "Да",
+    "witness_menu_item_id": 886
+  },
+  {
+    "scenario_id": "N09",
+    "state": "Да",
+    "witness_menu_item_id": 62
+  },
+  {
+    "scenario_id": "N10",
+    "state": "Да",
+    "witness_menu_item_id": 73
+  },
+  {
+    "scenario_id": "N11",
+    "state": "Да",
+    "witness_menu_item_id": 4
+  },
+  {
+    "scenario_id": "N12",
+    "state": "Да",
+    "witness_menu_item_id": 556
+  },
+  {
+    "scenario_id": "N13",
+    "state": "Да",
+    "witness_menu_item_id": 73
+  },
+  {
+    "scenario_id": "N14",
+    "state": "Да",
+    "witness_menu_item_id": 464
+  },
+  {
+    "scenario_id": "N15",
+    "state": "Да",
+    "witness_menu_item_id": 606
+  },
+  {
+    "scenario_id": "N16",
+    "state": "Да",
+    "witness_menu_item_id": 851
+  },
+  {
+    "scenario_id": "N17",
+    "state": "Да",
+    "witness_menu_item_id": 154
+  },
+  {
+    "scenario_id": "N18",
+    "state": "Да",
+    "witness_menu_item_id": 857
+  },
+  {
+    "scenario_id": "N19",
+    "state": "Да",
+    "witness_menu_item_id": 72
+  },
+  {
+    "scenario_id": "N20",
+    "state": "Да",
+    "witness_menu_item_id": 199
+  },
+  {
+    "scenario_id": "NP01",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "NP02",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "NP03",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "NP04",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "S01",
+    "state": "Да",
+    "witness_menu_item_id": 75
+  },
+  {
+    "scenario_id": "S02",
+    "state": "Да",
+    "witness_menu_item_id": 89
+  },
+  {
+    "scenario_id": "S03",
+    "state": "Да",
+    "witness_menu_item_id": 272
+  },
+  {
+    "scenario_id": "S04",
+    "state": "Да",
+    "witness_menu_item_id": 447
+  },
+  {
+    "scenario_id": "S05",
+    "state": "Да",
+    "witness_menu_item_id": 169
+  },
+  {
+    "scenario_id": "S06",
+    "state": "Да",
+    "witness_menu_item_id": 701
+  },
+  {
+    "scenario_id": "S07",
+    "state": "Да",
+    "witness_menu_item_id": 39
+  },
+  {
+    "scenario_id": "S08",
+    "state": "Да",
+    "witness_menu_item_id": 564
+  },
+  {
+    "scenario_id": "S09",
+    "state": "Да",
+    "witness_menu_item_id": 497
+  },
+  {
+    "scenario_id": "S10",
+    "state": "Да",
+    "witness_menu_item_id": 106
+  },
+  {
+    "scenario_id": "S11",
+    "state": "Да",
+    "witness_menu_item_id": 168
+  },
+  {
+    "scenario_id": "S12",
+    "state": "Да",
+    "witness_menu_item_id": 390
+  },
+  {
+    "scenario_id": "S13",
+    "state": "Да",
+    "witness_menu_item_id": 586
+  },
+  {
+    "scenario_id": "S14",
+    "state": "Да",
+    "witness_menu_item_id": 452
+  },
+  {
+    "scenario_id": "S15",
+    "state": "Да",
+    "witness_menu_item_id": 63
+  },
+  {
+    "scenario_id": "S16",
+    "state": "Да",
+    "witness_menu_item_id": 852
+  },
+  {
+    "scenario_id": "S17",
+    "state": "Да",
+    "witness_menu_item_id": 801
+  },
+  {
+    "scenario_id": "S18",
+    "state": "Да",
+    "witness_menu_item_id": 481
+  },
+  {
+    "scenario_id": "S19",
+    "state": "Да",
+    "witness_menu_item_id": 185
+  },
+  {
+    "scenario_id": "S20",
+    "state": "Да",
+    "witness_menu_item_id": 179
+  },
+  {
+    "scenario_id": "T01",
+    "state": "Да",
+    "witness_menu_item_id": 435
+  },
+  {
+    "scenario_id": "T02",
+    "state": "Да",
+    "witness_menu_item_id": 512
+  },
+  {
+    "scenario_id": "T03",
+    "state": "Да",
+    "witness_menu_item_id": 561
+  },
+  {
+    "scenario_id": "T04",
+    "state": "Да",
+    "witness_menu_item_id": 717
+  },
+  {
+    "scenario_id": "T05",
+    "state": "Да",
+    "witness_menu_item_id": 76
+  },
+  {
+    "scenario_id": "T06",
+    "state": "Да",
+    "witness_menu_item_id": 471
+  },
+  {
+    "scenario_id": "T07",
+    "state": "Да",
+    "witness_menu_item_id": 261
+  },
+  {
+    "scenario_id": "T08",
+    "state": "Да",
+    "witness_menu_item_id": 155
+  },
+  {
+    "scenario_id": "T09",
+    "state": "Да",
+    "witness_menu_item_id": 204
+  },
+  {
+    "scenario_id": "T10",
+    "state": "Да",
+    "witness_menu_item_id": 57
+  },
+  {
+    "scenario_id": "T11",
+    "state": "Да",
+    "witness_menu_item_id": 1
+  },
+  {
+    "scenario_id": "T12",
+    "state": "Да",
+    "witness_menu_item_id": 558
+  },
+  {
+    "scenario_id": "T13",
+    "state": "Да",
+    "witness_menu_item_id": 582
+  },
+  {
+    "scenario_id": "T14",
+    "state": "Да",
+    "witness_menu_item_id": 436
+  },
+  {
+    "scenario_id": "T15",
+    "state": "Да",
+    "witness_menu_item_id": 72
+  },
+  {
+    "scenario_id": "T16",
+    "state": "Да",
+    "witness_menu_item_id": 164
+  },
+  {
+    "scenario_id": "T17",
+    "state": "Да",
+    "witness_menu_item_id": 480
+  },
+  {
+    "scenario_id": "T18",
+    "state": "Да",
+    "witness_menu_item_id": 12
+  },
+  {
+    "scenario_id": "T19",
+    "state": "Да",
+    "witness_menu_item_id": 261
+  },
+  {
+    "scenario_id": "T20",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z01",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z02",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z03",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z04",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z05",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z06",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z07",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z08",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z09",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z10",
+    "state": "Недостаточно сведений",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z11",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z12",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z13",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z14",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z15",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z16",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z17",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z18",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z19",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  },
+  {
+    "scenario_id": "Z20",
+    "state": "Подтверждено отсутствие",
+    "witness_menu_item_id": null
+  }
+]

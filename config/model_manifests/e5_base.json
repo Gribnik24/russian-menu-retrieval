@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "model_id": "e5_base",
+  "repo_id": "intfloat/multilingual-e5-base",
+  "commit_sha": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "spec_sha256": "86b06f6037640110f6e88da66cc483fc47c77d9f18ba9b0e6a605024a8d6777a",
+  "expected_files": [
+    {
+      "path": "1_Pooling/config.json",
+      "size": 200,
+      "sha256": null,
+      "git_blob_sha1": "2a824fa43c359360ecddb16808b539c6be892fef"
+    },
+    {
+      "path": "README.md",
+      "size": 179345,
+      "sha256": null,
+      "git_blob_sha1": "cb9a717ebcd784123f8bc5ea79b4ba0db4cf2f1d"
+    },
+    {
+      "path": "config.json",
+      "size": 694,
+      "sha256": null,
+      "git_blob_sha1": "2b827c7eb80b3765ec6f465ab7cbfe173388c9dc"
+    },
+    {
+      "path": "model.safetensors",
+      "size": 1112201288,
+      "sha256": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7",
+      "git_blob_sha1": null
+    },
+    {
+      "path": "modules.json",
+      "size": 387,
+      "sha256": null,
+      "git_blob_sha1": "ac2039abdf6ff023b27c919bb9675cfe378cb10f"
+    },
+    {
+      "path": "sentence_bert_config.json",
+      "size": 57,
+      "sha256": null,
+      "git_blob_sha1": "4eca68d85ecd3034cf4174d8a4033a75344ea62d"
+    },
+    {
+      "path": "sentencepiece.bpe.model",
+      "size": 5069051,
+      "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "git_blob_sha1": null
+    },
+    {
+      "path": "special_tokens_map.json",
+      "size": 280,
+      "sha256": null,
+      "git_blob_sha1": "d5698132694f4f1bcff08fa7d937b1701812598e"
+    },
+    {
+      "path": "tokenizer.json",
+      "size": 17082660,
+      "sha256": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+      "git_blob_sha1": null
+    },
+    {
+      "path": "tokenizer_config.json",
+      "size": 418,
+      "sha256": null,
+      "git_blob_sha1": "6de1940d16d38be9877bf7cc228c9377841b311f"
+    }
+  ],
+  "files": [
+    {
+      "path": "1_Pooling/config.json",
+      "size": 200,
+      "sha256": "f586ab6c734af7b8d14d898bfa7faa886f23b46f86dd1730514309893af13d75"
+    },
+    {
+      "path": "README.md",
+      "size": 179345,
+      "sha256": "9d129cb0b912b55c7b5378f976a9c35ae4796c80466b659ad63930d8ca090fca"
+    },
+    {
+      "path": "config.json",
+      "size": 694,
+      "sha256": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4"
+    },
+    {
+      "path": "model.safetensors",
+      "size": 1112201288,
+      "sha256": "a18a44fad1d0b46ded15928144138cff1135d5cc8233bdd90be5f18822de09a7"
+    },
+    {
+      "path": "modules.json",
+      "size": 387,
+      "sha256": "c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04"
+    },
+    {
+      "path": "sentence_bert_config.json",
+      "size": 57,
+      "sha256": "948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529"
+    },
+    {
+      "path": "sentencepiece.bpe.model",
+      "size": 5069051,
+      "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+    },
+    {
+      "path": "special_tokens_map.json",
+      "size": 280,
+      "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+    },
+    {
+      "path": "tokenizer.json",
+      "size": 17082660,
+      "sha256": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "size": 418,
+      "sha256": "efb5c0d09722e5fe59a462cd2a9976ee216d55b037597d997cd3fe833216da15"
+    }
+  ],
+  "started_at": "2026-11-01T10:35:57.528546+00:00",
+  "loader_version": "1.0.0",
+  "loader_sha256": "e7b15c8c01b10afec8375282b30fd071fff35c198660161f0ab9a3913a254d05",
+  "code_revision": null,
+  "remote_code_execution_approved": false,
+  "completed_at": "2026-11-01T10:46:00.071140+00:00",
+  "hub_version": "2.4.0"
+}

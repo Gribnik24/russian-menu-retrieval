@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "model_id": "giga",
+  "repo_id": "ai-sage/Giga-Embeddings-instruct-480M-0826",
+  "commit_sha": "1763d603adac8057bd6482a708001b0ed2e0a903",
+  "spec_sha256": "017412801f71524078a4e4328c7c5d05f859cbcbf0f3fc42970634f48c8659d9",
+  "expected_files": [
+    {
+      "path": "1_Pooling/config.json",
+      "size": 298,
+      "sha256": null,
+      "git_blob_sha1": "9746b45fd2637c3d206b02b51627d1bf2ccec0ae"
+    },
+    {
+      "path": "2_Normalize/config.json",
+      "size": 3,
+      "sha256": null,
+      "git_blob_sha1": "0967ef424bce6791893e9a57bb952f80fd536e93"
+    },
+    {
+      "path": "README.md",
+      "size": 25812,
+      "sha256": null,
+      "git_blob_sha1": "d01af5e2946d0b00d39df4b92aac0914cf487ec1"
+    },
+    {
+      "path": "config.json",
+      "size": 1562,
+      "sha256": null,
+      "git_blob_sha1": "a678b7cd769e8624d9206670ed8dde682ee9ab63"
+    },
+    {
+      "path": "config_sentence_transformers.json",
+      "size": 223,
+      "sha256": null,
+      "git_blob_sha1": "c3910a4fccbc906159982ac758ffbd0125e344b0"
+    },
+    {
+      "path": "configuration_gigarembed.py",
+      "size": 150,
+      "sha256": null,
+      "git_blob_sha1": "f300c1ae22158a8f9e0371f3f3515223a4210eb4"
+    },
+    {
+      "path": "model.safetensors",
+      "size": 967470272,
+      "sha256": "9ce03c6c5ae02baebb42ce3015b6f3e628c5fec7b7745bc2490f6ff961a654a5",
+      "git_blob_sha1": null
+    },
+    {
+      "path": "modeling_gigarembed.py",
+      "size": 4655,
+      "sha256": null,
+      "git_blob_sha1": "d4ac81d095a9ad78cc9edd158ac1ba543f008ffc"
+    },
+    {
+      "path": "modules.json",
+      "size": 350,
+      "sha256": null,
+      "git_blob_sha1": "a32b46a13926a0aeb8367448eef21d776acd09b9"
+    },
+    {
+      "path": "sentence_bert_config.json",
+      "size": 55,
+      "sha256": null,
+      "git_blob_sha1": "b3030f4edaca7791ed3d3bfd6dd41bb25b54718c"
+    },
+    {
+      "path": "special_tokens_map.json",
+      "size": 551,
+      "sha256": null,
+      "git_blob_sha1": "492d4b2966a1763442d426d880dbc29f94906e4c"
+    },
+    {
+      "path": "tokenizer.json",
+      "size": 10728166,
+      "sha256": "0870f9c0f06a677f7e939e7765ae3a5d9582f2a6d7e7258176ecd1a3eab96cef",
+      "git_blob_sha1": null
+    },
+    {
+      "path": "tokenizer_config.json",
+      "size": 212,
+      "sha256": null,
+      "git_blob_sha1": "f95d12101ece72299ec4263908d5c8153a4840c0"
+    }
+  ],
+  "files": [
+    {
+      "path": "1_Pooling/config.json",
+      "size": 298,
+      "sha256": "39843b49282a69b60b0ce46529f6cb744d2905b2ab9baf3e244251dc0c61fb80"
+    },
+    {
+      "path": "2_Normalize/config.json",
+      "size": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "README.md",
+      "size": 25812,
+      "sha256": "c02ae1f0cd8fa7fe335ce3d1a9f50b52dd036ba9e936f4fe9025368571e4d972"
+    },
+    {
+      "path": "config.json",
+      "size": 1562,
+      "sha256": "99968b29efb4dafdd3ba88da19677a2b7046b6c761d8f9deb078c4eed49ddfeb"
+    },
+    {
+      "path": "config_sentence_transformers.json",
+      "size": 223,
+      "sha256": "63ab8ab57df89362caafa22dd7d82d8642b8a6fb18e617387618b7ec33a8ef98"
+    },
+    {
+      "path": "configuration_gigarembed.py",
+      "size": 150,
+      "sha256": "96e135d1ca3ae77d456b7bbc4973d74277b495f3e664e0c12855f2d642e14b5d"
+    },
+    {
+      "path": "model.safetensors",
+      "size": 967470272,
+      "sha256": "9ce03c6c5ae02baebb42ce3015b6f3e628c5fec7b7745bc2490f6ff961a654a5"
+    },
+    {
+      "path": "modeling_gigarembed.py",
+      "size": 4655,
+      "sha256": "2e3160131a46ab8a65649d514a84fc2a2002404c106c2e81548883c062a63418"
+    },
+    {
+      "path": "modules.json",
+      "size": 350,
+      "sha256": "21ddb3037a55ebf4549eb5c1dc44c3f28f10b56ec7f1335c92fd90e5b30d88ac"
+    },
+    {
+      "path": "sentence_bert_config.json",
+      "size": 55,
+      "sha256": "23aa234ef6021d513cdf56947c07aaa6977000d85dcd1fd423f650b3382a39ca"
+    },
+    {
+      "path": "special_tokens_map.json",
+      "size": 551,
+      "sha256": "82d96d7a9e6ced037f12394b7ea6a5b02e6ca87e0d11edaa8d60d9be857ce7db"
+    },
+    {
+      "path": "tokenizer.json",
+      "size": 10728166,
+      "sha256": "0870f9c0f06a677f7e939e7765ae3a5d9582f2a6d7e7258176ecd1a3eab96cef"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "size": 212,
+      "sha256": "57981f331fd010c7be87f58e7570b2061dd14d98be53063ad8972e9c4db0b644"
+    }
+  ],
+  "started_at": "2026-11-02T05:37:50.714106+00:00",
+  "loader_version": "1.0.0",
+  "loader_sha256": "e2ca25661f1a61565aa89eaade694e2109fef0ca1a0931412f23236dda7fa47d",
+  "code_revision": "1763d603adac8057bd6482a708001b0ed2e0a903",
+  "remote_code_execution_approved": false,
+  "completed_at": "2026-11-02T06:00:06.294927+00:00",
+  "hub_version": "2.4.0"
+}

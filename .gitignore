@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+models/
+cache/
+/config/model_download_report.json
+/config/.model_download.lock
+external_inputs/
+.env
+.env.*
+*.log

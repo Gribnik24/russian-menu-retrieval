@@ -1,0 +1,92 @@
+{
+  "models": [
+    {
+      "id": "minilm",
+      "display_name": "MiniLM",
+      "repo_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "model_card": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "license": "apache-2.0",
+      "requested_revision": "main",
+      "embedding_dimension": 384,
+      "encoding": {
+        "pooling": "mean",
+        "max_sequence_length": 128,
+        "query_template": "{text}",
+        "document_template": "{text}",
+        "normalize_embeddings": true,
+        "quantization": null
+      },
+      "remote_code": {
+        "required": false,
+        "execution_approved": false
+      }
+    },
+    {
+      "id": "e5_base",
+      "display_name": "E5 Base",
+      "repo_id": "intfloat/multilingual-e5-base",
+      "model_card": "https://huggingface.co/intfloat/multilingual-e5-base",
+      "license": "mit",
+      "requested_revision": "main",
+      "embedding_dimension": 768,
+      "encoding": {
+        "pooling": "mean",
+        "max_sequence_length": 512,
+        "query_template": "query: {text}",
+        "document_template": "passage: {text}",
+        "normalize_embeddings": true,
+        "quantization": null
+      },
+      "remote_code": {
+        "required": false,
+        "execution_approved": false
+      }
+    },
+    {
+      "id": "giga",
+      "display_name": "Giga 480M",
+      "repo_id": "ai-sage/Giga-Embeddings-instruct-480M-0826",
+      "model_card": "https://huggingface.co/ai-sage/Giga-Embeddings-instruct-480M-0826",
+      "license": "mit",
+      "requested_revision": "main",
+      "embedding_dimension": 1024,
+      "encoding": {
+        "pooling": "mean",
+        "max_sequence_length": 8192,
+        "query_template": "Instruct: Given a restaurant menu query, retrieve dishes that match the user's request.\nQuery: {text}",
+        "document_template": "{text}",
+        "normalize_embeddings": true,
+        "quantization": null
+      },
+      "remote_code": {
+        "required": true,
+        "execution_approved": false
+      },
+      "required_files": [
+        "configuration_gigarembed.py",
+        "modeling_gigarembed.py"
+      ]
+    },
+    {
+      "id": "qwen",
+      "display_name": "Qwen",
+      "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+      "model_card": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+      "license": "apache-2.0",
+      "requested_revision": "main",
+      "embedding_dimension": 1024,
+      "encoding": {
+        "pooling": "last_non_padding_token",
+        "max_sequence_length": 32768,
+        "query_template": "Instruct: Given a restaurant menu query, retrieve dishes that match the user's request.\nQuery: {text}",
+        "document_template": "{text}",
+        "normalize_embeddings": true,
+        "quantization": null
+      },
+      "remote_code": {
+        "required": false,
+        "execution_approved": false
+      }
+    }
+  ]
+}
