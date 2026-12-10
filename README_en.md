@@ -20,12 +20,23 @@ python -m menu_research.src evaluate
 
 `evaluate` prints a JSON report computed from the saved rankings. The [research notebook](menu_research/research.ipynb) includes worked examples and tables with saved outputs that can be read directly on GitHub.
 
+## Tables and listings in the paper
+
+The [report](data/experiment/report.json) gives results by method and mode. [scenario_ids.json](data/experiment/scenario_ids.json) maps test scenario IDs to their numbers in the report.
+
 | Paper result | Where to find or reproduce it |
 |---|---|
-| Modes A, B, C and D and menu item formats | A joins field values with spaces. B serializes the same fields as JSON. C and D apply predefined scenario filters before ranking. The notebook shows an example of both representations. |
-| Tables 2 and 3 | Mean nDCG@5 over 83 scenarios, and a comparison of two grading schemes on the same 53 scenarios. The [report](data/experiment/report.json) lists scenario IDs and counts by group. |
-| Tables 4 and 5 | Paired differences, sample standard deviations, and individual 95% bootstrap intervals across scenarios. See `primary.paired_differences` in the report. |
-| Refusals | Correct and false refusals under transferred and separately tuned thresholds. See `refusal_threshold_comparison` in the report. |
+| Table 1. Search modes | A joins field values with spaces. B encodes the same values as JSON with field names. C and D use A and B, respectively, with [filtering before ranking](docs/PROTOCOL.md). |
+| Table 2. Ranking quality | The `ndcg_at_5` field in `primary.systems` gives mean nDCG@5 over 83 scenarios for each method in modes A–D. |
+| Table 3. Item representation | For B−A and D−C over 83 scenarios, see `primary.paired_differences`. The `mean_difference` and `ci95` fields give the mean paired difference and its 95% bootstrap confidence interval. |
+| Table 4. Filtering | For C−A and D−B over the same 83 scenarios, use the same fields in `primary.paired_differences`. |
+| Table 5. Graded and strict scoring | For the same 53 scenarios with a full match, calculate C−A and D−B from the means in `graded_on_full_match_cohort` (partial credit allowed) and `full_match_sensitivity.systems` (full matches only). |
+| Table 6. Refusals at a fixed threshold | In `refusals`, calculate C−A and D−B separately for correct refusals (`correct_refusals`, 26 queries without an answer) and false refusals (`false_refusals`, 106 queries with a full match). |
+| After Table 6. Threshold tuning | In `refusal_threshold_comparison`, compare transferring the threshold from A to C or B to D (`transferred`) with tuning it separately for each filtered mode on the tuning set (`separate`). |
+
+- **Listings 1 and 2.** The [notebook](menu_research/research.ipynb) shows menu item 831 as space-separated values and as JSON. The [`render` function](menu_research/src/schema.py) produces both representations.
+- **Listings 3 and 4.** The [model registry](config/model_registry.json) supplies `encoding.query_template` and `encoding.document_template` for E5-base. Giga 480M and Qwen 0.6B share the same `encoding.query_template`.
+- **Listing 5.** The [tuning set](data/experiment/tuning_scenarios.jsonl) contains both query formulations and the filters for scenario `NP03`.
 
 ## Materials and limitations
 
